@@ -1,14 +1,18 @@
-name: Runner probe
+name: Runner probe 2
 
 on:
   workflow_dispatch:
 
 jobs:
-  linux:
-    runs-on: ubuntu-latest
+  mac13:
+    runs-on: macos-13
     steps:
-      - run: echo linux OK
-  mac:
-    runs-on: macos-15
+      - run: echo mac13 OK
+  mac14:
+    runs-on: macos-14
     steps:
-      - run: echo mac OK
+      - run: echo mac14 OK
+  maclatest:
+    runs-on: macos-latest
+    steps:
+      - run: echo maclatest OK
